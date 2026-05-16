@@ -1,0 +1,75 @@
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.crt
+
+# Logs
+*.log
+logs/
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+
+# Node / package managers
+node_modules/
+.npm/
+.pnpm-store/
+.yarn/cache/
+.yarn/unplugged/
+.yarn/build-state.yml
+
+# Builds and generated output
+dist/
+build/
+out/
+coverage/
+.tmp/
+temp/
+.cache/
+
+# AI agent/tool local runtime artifacts
+.codex/
+.claude/
+.trae/
+.cursor/
+.windsurf/
+.continue/
+.aider*
+.roo/
+.kilocode/
+.kiro/
+.augment/
+.qodo/
+.gemini/
+.goose/
+.openhands/
+.serena/
+
+# Agent repository metadata: ignore by default, allow curated marketplace config
+.agents/*
+!.agents/plugins/
+.agents/plugins/*
+!.agents/plugins/marketplace.json
