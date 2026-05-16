@@ -1,0 +1,7 @@
+interface:
+  display_name: "README Writing"
+  short_description: "Create human- and agent-ready README files"
+  default_prompt: "Use $readme-writing to create a README tailored to this repository type."
+
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,17 @@
+{
+  "name": "flawless",
+  "version": "0.1.0",
+  "description": "Cross-agent documentation skills for creating README files that serve humans and AI agents.",
+  "author": {
+    "name": "Flawless"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "readme",
+    "documentation",
+    "claude-code",
+    "codex"
+  ],
+  "skills": "./skills/"
+}

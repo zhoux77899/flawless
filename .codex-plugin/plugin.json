@@ -1,0 +1,34 @@
+{
+  "name": "flawless",
+  "version": "0.1.0",
+  "description": "Cross-agent documentation skills for creating README files that serve humans and AI agents.",
+  "author": {
+    "name": "Flawless"
+  },
+  "license": "MIT",
+  "keywords": [
+    "agent-skills",
+    "readme",
+    "documentation",
+    "claude-code",
+    "codex"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Flawless",
+    "shortDescription": "Cross-agent skills for excellent project documentation",
+    "longDescription": "Flawless bundles Agent Skills that help Claude Code, Codex, and other compatible agents create high-quality project documentation. The readme-writing skill analyzes a repository, selects type-specific README guidance, and includes agent-facing notes only when they fit the project.",
+    "developerName": "Flawless",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Use /flawless:readme-writing to create a README.",
+      "Write a README tailored to this repository type.",
+      "Improve this repository README for users and agents."
+    ],
+    "brandColor": "#2563EB"
+  }
+}
