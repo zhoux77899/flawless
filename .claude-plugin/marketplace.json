@@ -1,0 +1,23 @@
+{
+  "name": "zhoux77899-flawless",
+  "owner": {
+    "name": "Flawless"
+  },
+  "metadata": {
+    "description": "Cross-agent documentation skills for creating README files that serve humans and AI agents.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "flawless",
+      "source": "./",
+      "description": "Cross-agent documentation skills for creating README files that serve humans and AI agents.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Flawless"
+      },
+      "category": "productivity",
+      "homepage": "https://github.com/zhoux77899/flawless"
+    }
+  ]
+}
