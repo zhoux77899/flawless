@@ -3,8 +3,11 @@
   "version": "0.1.0",
   "description": "Cross-agent documentation skills for creating README files that serve humans and AI agents.",
   "author": {
-    "name": "Flawless"
+    "name": "Flawless",
+    "url": "https://github.com/zhoux77899/flawless"
   },
+  "homepage": "https://github.com/zhoux77899/flawless",
+  "repository": "https://github.com/zhoux77899/flawless",
   "license": "MIT",
   "keywords": [
     "agent-skills",
@@ -24,6 +27,7 @@
       "Interactive",
       "Write"
     ],
+    "websiteURL": "https://github.com/zhoux77899/flawless",
     "defaultPrompt": [
       "Use /flawless:readme-writing to create a README.",
       "Write a README tailored to this repository type.",
