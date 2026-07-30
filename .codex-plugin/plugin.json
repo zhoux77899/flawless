@@ -33,6 +33,8 @@
       "Write a README tailored to this repository type.",
       "Improve this repository README for users and agents."
     ],
-    "brandColor": "#2563EB"
+    "brandColor": "#2563EB",
+    "composerIcon": "./assets/flawless-icon.png",
+    "logo": "./assets/flawless-icon.png"
   }
 }
